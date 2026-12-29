@@ -1,6 +1,6 @@
 # Stock & ETF Risk Lab
 
-[![ci](https://github.com/Dinusanth12/enterprise-options-trading-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Dinusanth12/enterprise-options-trading-platform/actions/workflows/ci.yml)
+[![ci](https://github.com/Dinusanth12/Stock_-_ETF_Risk_Lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Dinusanth12/Stock_-_ETF_Risk_Lab/actions/workflows/ci.yml)
 
 Pick some stocks or ETFs and weights, and see how the mix has done, how rough the ride was, how it moves against a benchmark, and the range it could land in over the next year. It is a learning and research project: nothing here connects to a broker or moves money.
 

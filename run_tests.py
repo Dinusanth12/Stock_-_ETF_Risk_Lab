@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Test runner for the Options Simulator Pro.
+Test runner for the options pricing engine.
 """
 
 import subprocess
@@ -9,7 +9,7 @@ import os
 
 def run_tests():
     """Run all tests with coverage."""
-    print("🧪 Running Options Simulator Pro Tests...")
+    print("🧪 Running options pricing engine Tests...")
     print("=" * 50)
     
     # Add the app directory to the Python path

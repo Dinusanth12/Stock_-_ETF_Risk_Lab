@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Test script to verify improvements to the Options Simulator Pro.
+Test script to verify improvements to the options pricing engine.
 
 This script tests:
 1. Dropdown styling improvements
@@ -84,7 +84,7 @@ def test_frontend():
 
 def main():
     """Run all tests."""
-    print("🚀 Testing Options Simulator Pro Improvements")
+    print("🚀 Testing options pricing engine Improvements")
     print("=" * 50)
     
     # Test backend

@@ -1,5 +1,5 @@
 """
-Surface plot data API endpoint for the Options Simulator Pro.
+Surface plot data API endpoint for the options pricing engine.
 """
 
 from fastapi import APIRouter, HTTPException

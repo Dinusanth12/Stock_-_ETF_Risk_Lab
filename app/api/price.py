@@ -1,5 +1,5 @@
 """
-Price calculation API endpoint for the Options Simulator Pro.
+Price calculation API endpoint for the options pricing engine.
 """
 
 from fastapi import APIRouter, HTTPException

@@ -1,8 +1,7 @@
 """
-Advanced Analytics Engine Component for Enterprise Options Trading Platform.
+Advanced Analytics Engine Component for the old options dashboard.
 
-This module provides sophisticated analytics tools inspired by 
-research platforms used by HRT, Citadel, and other elite quantitative firms.
+This module provides analytics tools.
 """
 
 import streamlit as st

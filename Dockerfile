@@ -1,4 +1,4 @@
-# Production Dockerfile for Enterprise Options Trading Platform
+# Production Dockerfile for the Stock & ETF Risk Lab
 FROM python:3.11-slim
 
 # Set environment variables

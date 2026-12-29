@@ -1,5 +1,5 @@
 """
-Database Models for Enterprise Options Trading Platform.
+Database Models for the old options dashboard.
 
 This module defines SQLAlchemy models for user management,
 portfolio tracking, trading history, and risk metrics.

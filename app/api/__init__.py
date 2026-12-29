@@ -1,5 +1,5 @@
 """
-API endpoints for the Options Simulator Pro.
+API endpoints for the options pricing engine.
 """
 
 from . import price, greeks, surface

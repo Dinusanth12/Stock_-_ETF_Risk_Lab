@@ -1,5 +1,7 @@
 # Portfolio, Risk Management & Trading Data Explanation
 
+> Covers the earlier options dashboard, which is kept but not being developed. For the stock and ETF dashboard, start with the [README](../README.md).
+
 ## 🤔 Your Question: "I mean for the portfolio risk management trading and all that"
 
 **Great question!** You're asking specifically about the **Portfolio, Risk Management, and Trading** sections. Here's the truth about the data in these sections:
@@ -153,7 +155,7 @@ active_orders = [
 
 ### **3. Demo Environment**
 - Shows what a real platform looks like
-- Demonstrates professional features
+- Shows how the screens work
 - Provides realistic experience
 
 ## 🔧 **How to Make It More Real**
@@ -186,4 +188,4 @@ active_orders = [
 3. **Understanding risk concepts** through visualization
 4. **Seeing real market data** in the dashboard
 
-**This is exactly how professional trading simulators work!** They provide a safe environment to learn without risking real money.
+No real money or real orders are involved.

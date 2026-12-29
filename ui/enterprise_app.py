@@ -1,17 +1,14 @@
 """
-Enterprise Options Trading Platform - Professional Grade Frontend
-
-This application follows the exact design patterns and architecture used by 
-top quantitative firms like HRT, Citadel, Two Sigma, and other elite trading firms.
+The earlier options dashboard, kept but not being developed
 
 Features:
-- Real-time data visualization
-- Professional risk management dashboard
+- Data visualization
+- Risk management dashboard
 - Advanced analytics and Greeks calculation
-- Institutional-grade UI components
+- Shared UI components
 - Multi-timeframe analysis
 - Portfolio risk monitoring
-- Professional trading interface
+- Trading interface
 """
 
 import streamlit as st
@@ -46,7 +43,7 @@ from ui.styles.enterprise_css import get_enterprise_css
 
 # Configure Streamlit for enterprise use
 st.set_page_config(
-    page_title="Enterprise Options Trading Platform",
+    page_title="Options dashboard (earlier work)",
     page_icon="📈",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -56,7 +53,7 @@ st.set_page_config(
 st.markdown(get_enterprise_css(), unsafe_allow_html=True)
 
 class EnterpriseTradingPlatform:
-    """Enterprise-grade trading platform with real-time capabilities."""
+    """The options dashboard app."""
     
     def __init__(self):
         self.session_state = st.session_state
@@ -105,12 +102,12 @@ class EnterpriseTradingPlatform:
             """)
     
     def create_enterprise_header(self) -> None:
-        """Create enterprise-grade header with real-time status and market data."""
+        """Create the header with status and market data."""
         st.markdown("""
         <div class="enterprise-header">
             <div class="header-main">
                 <div class="logo-section">
-                    <h1 class="platform-title">📈 Enterprise Options Trading Platform</h1>
+                    <h1 class="platform-title">📈 Options dashboard</h1>
                     <div class="status-indicator live">LIVE</div>
                 </div>
                 <div class="market-data">
@@ -201,7 +198,7 @@ class EnterpriseTradingPlatform:
     def render_trading_tab(self, tabs):
         """Render the trading interface tab."""
         with tabs[4]:
-            st.markdown('<h2 class="section-title">Professional Trading Interface</h2>', unsafe_allow_html=True)
+            st.markdown('<h2 class="section-title">Trading interface</h2>', unsafe_allow_html=True)
             render_trading_interface()
     
     def render_reports_tab(self, tabs):

@@ -1,5 +1,5 @@
 """
-Market Data Service for Enterprise Options Trading Platform.
+Market Data Service for the old options dashboard.
 
 This module provides real-time and historical market data integration
 using various data sources like Alpha Vantage, Yahoo Finance, etc.

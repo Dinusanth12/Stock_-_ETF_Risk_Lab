@@ -1,12 +1,11 @@
 """
 Enterprise CSS Styling for Options Trading Platform.
 
-This module provides professional styling inspired by 
-trading platforms used by HRT, Citadel, and other elite quantitative firms.
+This module provides styling.
 """
 
 def get_enterprise_css():
-    """Return enterprise-grade CSS styling."""
+    """Return the CSS."""
     return """
     <style>
     /* Enterprise Color Palette */

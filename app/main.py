@@ -1,5 +1,5 @@
 """
-Main FastAPI application for the Options Simulator Pro.
+Main FastAPI application for the options pricing engine.
 
 This module provides the main entry point for the FastAPI application
 with all API endpoints for option pricing and Greeks calculation.
@@ -18,9 +18,9 @@ from .utils.validation import OptionInput
 
 # Create FastAPI app
 app = FastAPI(
-    title="Options Simulator Pro",
+    title="Options pricing engine",
     description="""
-    A comprehensive options pricing and Greeks simulator for traders and finance students.
+    The REST API of the earlier options pricing engine in the Stock & ETF Risk Lab repo.
     
     ## Features
     
@@ -41,8 +41,8 @@ app = FastAPI(
     """,
     version="1.0.0",
     contact={
-        "name": "Options Simulator Pro",
-        "url": "https://github.com/options-simulator-pro",
+        "name": "Options pricing engine",
+        "url": "https://github.com/Dinusanth12/Stock_-_ETF_Risk_Lab",
     },
     license_info={
         "name": "MIT",
@@ -74,9 +74,9 @@ async def root():
         API information and available endpoints
     """
     return {
-        "message": "Options Simulator Pro API",
+        "message": "Options pricing engine API",
         "version": "1.0.0",
-        "description": "Comprehensive options pricing and Greeks simulator",
+        "description": "Options pricing and Greeks (earlier work in the Stock & ETF Risk Lab repo)",
         "endpoints": {
             "pricing": "/api/v1/price",
             "greeks": "/api/v1/greeks",
@@ -100,7 +100,7 @@ async def health_check():
     """
     return {
         "status": "healthy",
-        "message": "Options Simulator Pro API is running",
+        "message": "Options pricing engine API is running",
         "version": "1.0.0",
         "timestamp": "2024-01-01T00:00:00Z"
     }
@@ -116,13 +116,13 @@ async def api_health_check():
     """
     return {
         "status": "healthy",
-        "message": "Options Simulator Pro API is running",
+        "message": "Options pricing engine API is running",
         "version": "1.0.0",
         "timestamp": "2024-01-01T00:00:00Z"
     }
     return {
         "status": "healthy",
-        "service": "Options Simulator Pro",
+        "service": "Options pricing engine",
         "version": "1.0.0"
     }
 
@@ -224,9 +224,9 @@ async def get_api_info():
     """
     return {
         "api_info": {
-            "name": "Options Simulator Pro",
+            "name": "Options pricing engine",
             "version": "1.0.0",
-            "description": "Comprehensive options pricing and Greeks simulator"
+            "description": "Options pricing and Greeks (earlier work in the Stock & ETF Risk Lab repo)"
         },
         "models": {
             "black_scholes": {

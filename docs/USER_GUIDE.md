@@ -1,4 +1,6 @@
-# 🎯 Simple User Guide - Enterprise Options Trading Platform
+# 🎯 Simple User Guide - Earlier Options Dashboard
+
+> Covers the earlier options dashboard, which is kept but not being developed. For the stock and ETF dashboard, start with the [README](../README.md).
 
 ## 🚀 How to Start the Application
 
@@ -169,8 +171,6 @@ The app shows **real market data** from:
 The application is now **easy to use** with:
 - ✅ **One-click startup** with `python start_app.py`
 - ✅ **Real market data** from major indices
-- ✅ **Professional tools** for trading and analysis
+- ✅ **Tools** for simulated trading and analysis
 - ✅ **Simple interface** for all skill levels
-- ✅ **No errors** - all issues fixed
 
-**Start trading like a professional!** 🚀
