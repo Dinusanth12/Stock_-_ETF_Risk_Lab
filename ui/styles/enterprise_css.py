@@ -5,7 +5,7 @@ This module provides styling.
 """
 
 def get_enterprise_css():
-    """Return enterprise-grade CSS styling."""
+    """Return the CSS."""
     return """
     <style>
     /* Enterprise Color Palette */

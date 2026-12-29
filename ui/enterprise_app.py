@@ -53,7 +53,7 @@ st.set_page_config(
 st.markdown(get_enterprise_css(), unsafe_allow_html=True)
 
 class EnterpriseTradingPlatform:
-    """Enterprise-grade trading platform with real-time capabilities."""
+    """The options dashboard app."""
     
     def __init__(self):
         self.session_state = st.session_state
@@ -102,7 +102,7 @@ class EnterpriseTradingPlatform:
             """)
     
     def create_enterprise_header(self) -> None:
-        """Create enterprise-grade header with real-time status and market data."""
+        """Create the header with status and market data."""
         st.markdown("""
         <div class="enterprise-header">
             <div class="header-main">
