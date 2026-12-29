@@ -12,14 +12,9 @@ import time
 from datetime import datetime
 
 def print_banner():
-    """Print enterprise banner."""
+    """Print the start-up banner."""
     print("=" * 80)
-    print("🏦 ENTERPRISE OPTIONS TRADING PLATFORM")
-    print("=" * 80)
-    print("🚀 Professional Grade Frontend")
-    print("📊 Real-time Analytics & Risk Management")
-    print("🎯 Institutional Trading Tools")
-    print("⚡ High-Performance Architecture")
+    print("Options dashboard (earlier work)")
     print("=" * 80)
     print(f"🕐 Started at: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     print("=" * 80)
@@ -63,7 +58,7 @@ def check_dependencies():
 
 def start_enterprise_frontend():
     """Start the enterprise frontend."""
-    print("🎨 Starting Enterprise Options Trading Platform...")
+    print("🎨 Starting the options dashboard...")
     print("🌐 Frontend URL: http://localhost:8501")
     print("📊 Backend API: http://localhost:8000")
     print("=" * 80)
@@ -110,9 +105,9 @@ def main():
     success = start_enterprise_frontend()
     
     if success:
-        print("✅ Enterprise frontend started successfully")
+        print("✅ Dashboard started")
     else:
-        print("❌ Failed to start enterprise frontend")
+        print("❌ Failed to start the dashboard")
 
 if __name__ == "__main__":
     main()

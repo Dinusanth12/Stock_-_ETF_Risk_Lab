@@ -1,5 +1,5 @@
 """
-Comprehensive Test Suite for Enterprise Options Trading Platform.
+Comprehensive Test Suite for the old options dashboard.
 
 This module provides extensive testing for all components including:
 - API endpoints

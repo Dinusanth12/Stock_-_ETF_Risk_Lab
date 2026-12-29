@@ -1,5 +1,5 @@
 """
-API client utilities for Options Simulator Pro.
+API client utilities for options pricing engine.
 
 This module handles all API communication with the backend.
 """

@@ -1,5 +1,5 @@
 """
-Security and Authentication Module for Enterprise Options Trading Platform.
+Security and Authentication Module for the old options dashboard.
 
 This module provides JWT-based authentication, password hashing,
 and security utilities for the trading platform.

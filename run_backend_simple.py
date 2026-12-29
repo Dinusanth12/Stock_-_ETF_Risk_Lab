@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Simple Backend Launcher for Options Simulator Pro.
+Simple Backend Launcher for options pricing engine.
 
 This script starts the FastAPI backend server with proper error handling.
 """
@@ -53,7 +53,7 @@ def kill_process_on_port(port: int):
 
 def start_backend():
     """Start the backend server."""
-    print("🚀 Starting Options Simulator Pro Backend...")
+    print("🚀 Starting options pricing engine Backend...")
     print("=" * 50)
     
     # Check if backend file exists

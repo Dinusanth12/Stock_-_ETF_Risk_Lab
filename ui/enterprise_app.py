@@ -1,5 +1,5 @@
 """
-Enterprise Options Trading Platform - Professional Grade Frontend
+The earlier options dashboard, kept but not being developed
 
 This application follows the exact design patterns and architecture used by 
 top quantitative firms like HRT, Citadel, Two Sigma, and other elite trading firms.
@@ -8,7 +8,7 @@ Features:
 - Real-time data visualization
 - Professional risk management dashboard
 - Advanced analytics and Greeks calculation
-- Institutional-grade UI components
+- Shared UI components
 - Multi-timeframe analysis
 - Portfolio risk monitoring
 - Professional trading interface
@@ -46,7 +46,7 @@ from ui.styles.enterprise_css import get_enterprise_css
 
 # Configure Streamlit for enterprise use
 st.set_page_config(
-    page_title="Enterprise Options Trading Platform",
+    page_title="Options dashboard (earlier work)",
     page_icon="📈",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -110,7 +110,7 @@ class EnterpriseTradingPlatform:
         <div class="enterprise-header">
             <div class="header-main">
                 <div class="logo-section">
-                    <h1 class="platform-title">📈 Enterprise Options Trading Platform</h1>
+                    <h1 class="platform-title">📈 Options dashboard</h1>
                     <div class="status-indicator live">LIVE</div>
                 </div>
                 <div class="market-data">

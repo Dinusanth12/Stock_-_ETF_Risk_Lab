@@ -1,5 +1,5 @@
 """
-Risk Management Dashboard Component for Enterprise Options Trading Platform.
+Risk Management Dashboard Component for the old options dashboard.
 
 This module provides comprehensive risk management tools inspired by 
 trading platforms used by HRT, Citadel, and other elite quantitative firms.

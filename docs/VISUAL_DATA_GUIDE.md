@@ -1,5 +1,7 @@
 # Visual Guide: Your Inputs vs Market Data
 
+> Covers the earlier options dashboard, which is kept but not being developed. For the stock and ETF dashboard, start with the [README](../README.md).
+
 ## 🤔 The Confusion
 
 You asked: **"Is this just random data inputted right? It's not what a user inputs? Shouldn't it be?"**

@@ -1,4 +1,6 @@
-# 🐳 Docker Deployment Guide - Enterprise Options Trading Platform
+# 🐳 Docker Deployment Guide - Earlier Options Dashboard
+
+> Covers the earlier options dashboard, which is kept but not being developed. For the stock and ETF dashboard, start with the [README](../README.md).
 
 ## 📋 **Prerequisites**
 
@@ -391,4 +393,4 @@ This Docker setup provides:
 - ✅ **Development**: Hot reload, volume mounts, debug mode
 - ✅ **Production**: Optimized builds, resource limits, restart policies
 
-**Perfect for**: Development, testing, staging, and production deployment of the Enterprise Options Trading Platform!
+**Perfect for**: Development, testing, staging, and production deployment of the earlier options dashboard!

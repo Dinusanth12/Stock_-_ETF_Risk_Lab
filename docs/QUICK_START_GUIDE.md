@@ -1,4 +1,6 @@
-# Quick Start Guide - Enhanced Options Simulator
+# Quick Start Guide - Earlier Options Dashboard
+
+> Covers the earlier options dashboard, which is kept but not being developed. For the stock and ETF dashboard, start with the [README](../README.md).
 
 ## 🚀 Getting Started
 

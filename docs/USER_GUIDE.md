@@ -1,4 +1,6 @@
-# 🎯 Simple User Guide - Enterprise Options Trading Platform
+# 🎯 Simple User Guide - Earlier Options Dashboard
+
+> Covers the earlier options dashboard, which is kept but not being developed. For the stock and ETF dashboard, start with the [README](../README.md).
 
 ## 🚀 How to Start the Application
 

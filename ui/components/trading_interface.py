@@ -1,7 +1,7 @@
 """
-Professional Trading Interface Component for Enterprise Options Trading Platform.
+Professional Trading Interface Component for the old options dashboard.
 
-This module provides institutional-grade trading tools inspired by 
+This module provides trading tools inspired by 
 trading platforms used by HRT, Citadel, and other elite quantitative firms.
 """
 

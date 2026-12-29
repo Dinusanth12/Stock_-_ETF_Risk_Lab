@@ -1,5 +1,7 @@
 # Data Source Explanation - How Your Inputs Drive the Calculations
 
+> Covers the earlier options dashboard, which is kept but not being developed. For the stock and ETF dashboard, start with the [README](../README.md).
+
 ## 🤔 Your Question: "Is this just random data inputted right? It's not what a user inputs? Shouldn't it be?"
 
 **Great question!** Let me clarify exactly how the data works in this application.

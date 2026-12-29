@@ -1,5 +1,5 @@
 """
-Input validation utilities for the Options Simulator Pro.
+Input validation utilities for the options pricing engine.
 """
 
 from typing import Union, Optional
