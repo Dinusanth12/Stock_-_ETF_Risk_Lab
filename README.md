@@ -1,55 +1,33 @@
-# Enterprise Options Trading Platform
+# Stock & ETF Risk Lab
 
 [![ci](https://github.com/Dinusanth12/enterprise-options-trading-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Dinusanth12/enterprise-options-trading-platform/actions/workflows/ci.yml)
 
-An options pricing engine with a REST API and a Streamlit dashboard. It prices European and American options three ways (Black-Scholes, a binomial tree and Monte Carlo with antithetic variates), computes every Greek, and draws price and Greek surfaces across strikes and expiries. It is a learning and research project: nothing here connects to a broker or moves money.
+Pick some stocks or ETFs and weights, and see how the mix has done, how rough the ride was, how it moves against a benchmark, and the range it could land in over the next year. It is a learning and research project: nothing here connects to a broker or moves money.
 
-## What is real and what is a mockup
+## Goals
 
-| Part | Status |
-|---|---|
-| Pricing engine (`app/core/`) | Real. Black-Scholes, binomial tree and Monte Carlo, each tested against known values |
-| Greeks and surfaces (`app/api/`) | Real. FastAPI endpoints for prices, Greeks, model comparison and surfaces |
-| Analytics tab | Real. Calls the API for prices, Greeks and surfaces |
-| Dashboard quotes | Recent prices for SPY, QQQ, IWM, GLD and TLT from Yahoo Finance through yfinance; simulated numbers if the download fails |
-| Risk, Portfolio, Trading and Reports tabs | Interface mockups filled with sample data. The VaR chart and order confirmations are generated, not computed from positions |
+1. Answer "what am I holding and how bad can it get" for stocks and ETFs: return, volatility, worst fall, one-day VaR and CVaR, beta, alpha, correlation.
+2. Use real prices or show an error. No simulated quotes.
+3. Test every number against a case with a known answer.
+4. Next: a comparison of rebalancing rules, and sector and factor exposure for ETF mixes.
+
+Options are no longer the focus.
 
 ## Run it
 
 ```bash
-pip install -r requirements.txt   # the full set, including the dashboard
-python start_app.py               # starts the API and the dashboard, opens the browser
+pip install -r requirements-ci.txt streamlit plotly yfinance
+streamlit run ui/stocks_app.py    # http://localhost:8501
 ```
 
-Or start the two halves yourself:
+## How it works
 
-```bash
-python run_backend.py             # API on http://localhost:8000, docs at /docs
-python run_enterprise_frontend.py # dashboard on http://localhost:8501
-```
+- `app/stocks/data.py` downloads adjusted closes from Yahoo Finance.
+- `app/stocks/analytics.py` computes the measures. The 12-month range resamples month-long blocks of real past days, which keeps volatility clustering and fat tails. It is a spread of the past, not a forecast.
 
-`docker-compose up` runs the API and the dashboard in containers.
+## Earlier work: options pricing
 
-## The API
-
-| Endpoint | What it returns |
-|---|---|
-| `POST /api/v1/price` | An option price from the chosen model |
-| `POST /api/v1/greeks` | Delta, gamma, theta, vega and rho |
-| `GET /api/v1/greeks/{greek}` | One Greek |
-| `GET /api/v1/compare` | The same option priced by all three models side by side |
-| `POST /api/v1/surface/price` | A price surface over strikes and expiries |
-| `POST /api/v1/surface/greek/{greek}` | A surface for one Greek |
-| `GET /api/v1/health` | Service status |
-
-Interactive documentation for every endpoint is at http://localhost:8000/docs once the API is running.
-
-## How the models work
-
-- **Black-Scholes** gives the closed-form price and Greeks for European options.
-- **The binomial tree** steps the stock up or down over many small periods and works backward from expiry, checking at each node whether exercising early is worth more. That is what prices American options.
-- **Monte Carlo** simulates thousands of price paths and averages the payoff. Each random path is paired with its mirror image (antithetic variates), which cancels much of the noise and narrows the error for the same number of paths.
-- **The comparison endpoint** prices one option all three ways, so you can watch the tree and the simulation converge on the Black-Scholes value as steps and paths increase.
+The first version priced European and American options with Black-Scholes, a binomial tree and Monte Carlo, with every Greek. That engine (`app/core/`), its REST API (`python run_backend.py`, docs at http://localhost:8000/docs) and the old dashboard (`python run_enterprise_frontend.py`, whose Risk, Portfolio, Trading and Reports tabs are mockups with sample data) are still here and tested, but not being developed.
 
 ## Tests
 
@@ -58,25 +36,18 @@ pip install -r requirements-ci.txt
 python -m pytest -q
 ```
 
-The model tests in `app/tests/` (91 cases) check Black-Scholes against textbook values, put-call parity, the tree converging to Black-Scholes, the early-exercise premium on American puts, and the Monte Carlo estimate landing inside its error band. CI runs them on every push. `requirements-ci.txt` skips the machine learning libraries in `requirements.txt` (several GB); the tests that need them skip themselves.
+`app/tests/test_stocks.py` checks the stock measures against known answers. The option model tests check Black-Scholes against textbook values, put-call parity, the tree converging to Black-Scholes, the early-exercise premium on American puts, and the Monte Carlo estimate landing inside its error band. CI runs them on every push. `requirements-ci.txt` skips the machine learning libraries in `requirements.txt` (several GB); the tests that need them skip themselves.
 
 ## Layout
 
 ```
 app/
-  core/       pricing models (models.py, binomial_tree.py, monte_carlo.py)
-  api/        FastAPI routes for price, greeks and surfaces
-  main.py     the API app
-  tests/      model tests
+  stocks/     price download and stock/ETF measures
+  core/       option pricing models (earlier work)
+  api/        option pricing REST routes (earlier work)
+  tests/      tests
 ui/
-  enterprise_app.py   the Streamlit dashboard
-  components/         one file per tab
-  utils/              API client and Yahoo Finance quotes
-start_app.py          starts both and opens the browser
+  stocks_app.py       the dashboard
+  enterprise_app.py   the old options dashboard
+start_app.py          starts the dashboard
 ```
-
-## Troubleshooting
-
-- **Port in use:** another program holds port 8000 or 8501; close it, or start the halves by hand on other ports.
-- **Dashboard does not open:** go to http://localhost:8501 yourself.
-- **No quotes:** Yahoo Finance may be unreachable or rate limiting; the dashboard falls back to simulated numbers and keeps working.

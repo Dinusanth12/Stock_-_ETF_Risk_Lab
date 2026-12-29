@@ -63,7 +63,7 @@ services:
     depends_on:
       backend:
         condition: service_healthy
-    command: ["streamlit", "run", "ui/enterprise_app.py", "--server.port", "8501", "--server.address", "0.0.0.0"]
+    command: ["streamlit", "run", "ui/stocks_app.py", "--server.port", "8501", "--server.address", "0.0.0.0"]
 
 volumes:
   postgres_data:
