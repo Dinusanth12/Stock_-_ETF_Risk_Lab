@@ -1,8 +1,7 @@
 """
-Professional Trading Interface Component for the old options dashboard.
+Trading interface Component for the old options dashboard.
 
-This module provides trading tools inspired by 
-trading platforms used by HRT, Citadel, and other elite quantitative firms.
+This module provides trading tools.
 """
 
 import streamlit as st
@@ -12,7 +11,7 @@ from typing import Dict, Any, List, Optional
 from datetime import datetime, timedelta
 
 def render_trading_interface():
-    """Render professional trading interface."""
+    """Render the trading interface."""
     
     # Create trading tabs
     trading_tabs = st.tabs([

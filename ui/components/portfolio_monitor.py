@@ -1,8 +1,7 @@
 """
 Portfolio Monitor Component for the old options dashboard.
 
-This module provides comprehensive portfolio management tools inspired by 
-trading platforms used by HRT, Citadel, and other elite quantitative firms.
+This module provides portfolio management tools.
 """
 
 import streamlit as st

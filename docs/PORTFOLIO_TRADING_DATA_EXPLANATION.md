@@ -155,7 +155,7 @@ active_orders = [
 
 ### **3. Demo Environment**
 - Shows what a real platform looks like
-- Demonstrates professional features
+- Shows how the screens work
 - Provides realistic experience
 
 ## 🔧 **How to Make It More Real**
@@ -188,4 +188,4 @@ active_orders = [
 3. **Understanding risk concepts** through visualization
 4. **Seeing real market data** in the dashboard
 
-**This is exactly how professional trading simulators work!** They provide a safe environment to learn without risking real money.
+No real money or real orders are involved.

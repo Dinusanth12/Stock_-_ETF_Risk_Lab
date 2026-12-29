@@ -1,17 +1,14 @@
 """
 The earlier options dashboard, kept but not being developed
 
-This application follows the exact design patterns and architecture used by 
-top quantitative firms like HRT, Citadel, Two Sigma, and other elite trading firms.
-
 Features:
-- Real-time data visualization
-- Professional risk management dashboard
+- Data visualization
+- Risk management dashboard
 - Advanced analytics and Greeks calculation
 - Shared UI components
 - Multi-timeframe analysis
 - Portfolio risk monitoring
-- Professional trading interface
+- Trading interface
 """
 
 import streamlit as st
@@ -201,7 +198,7 @@ class EnterpriseTradingPlatform:
     def render_trading_tab(self, tabs):
         """Render the trading interface tab."""
         with tabs[4]:
-            st.markdown('<h2 class="section-title">Professional Trading Interface</h2>', unsafe_allow_html=True)
+            st.markdown('<h2 class="section-title">Trading interface</h2>', unsafe_allow_html=True)
             render_trading_interface()
     
     def render_reports_tab(self, tabs):

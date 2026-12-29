@@ -1,8 +1,7 @@
 """
 Enterprise Frontend Runner for Options Trading Platform.
 
-This script launches the enterprise-grade frontend with professional
-styling and features inspired by top quantitative firms.
+This script launches the earlier options dashboard.
 """
 
 import subprocess

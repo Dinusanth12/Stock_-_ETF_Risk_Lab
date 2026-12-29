@@ -1,7 +1,7 @@
 """
 Advanced Machine Learning Models for Options Trading Platform.
 
-This module implements sophisticated ML models for volatility forecasting,
+This module implements ML models for volatility forecasting,
 option pricing, risk prediction, and market regime detection.
 """
 

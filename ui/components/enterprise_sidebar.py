@@ -1,8 +1,7 @@
 """
 Enterprise Sidebar Component for Options Trading Platform.
 
-This module provides a professional sidebar interface inspired by 
-trading platforms used by HRT, Citadel, and other elite quantitative firms.
+This module provides a sidebar interface.
 """
 
 import streamlit as st
@@ -11,7 +10,7 @@ from typing import Dict, Any, Optional
 from datetime import datetime, timedelta
 
 def render_enterprise_sidebar() -> Dict[str, Any]:
-    """Render enterprise-grade sidebar with professional controls."""
+    """Render the sidebar controls."""
     
     st.sidebar.markdown("""
     <div class="sidebar-header">

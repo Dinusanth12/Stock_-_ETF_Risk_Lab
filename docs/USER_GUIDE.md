@@ -171,8 +171,6 @@ The app shows **real market data** from:
 The application is now **easy to use** with:
 - ✅ **One-click startup** with `python start_app.py`
 - ✅ **Real market data** from major indices
-- ✅ **Professional tools** for trading and analysis
+- ✅ **Tools** for simulated trading and analysis
 - ✅ **Simple interface** for all skill levels
-- ✅ **No errors** - all issues fixed
 
-**Start trading like a professional!** 🚀

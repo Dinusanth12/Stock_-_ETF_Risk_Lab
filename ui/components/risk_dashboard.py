@@ -1,8 +1,7 @@
 """
 Risk Management Dashboard Component for the old options dashboard.
 
-This module provides comprehensive risk management tools inspired by 
-trading platforms used by HRT, Citadel, and other elite quantitative firms.
+This module provides risk management tools.
 """
 
 import streamlit as st
